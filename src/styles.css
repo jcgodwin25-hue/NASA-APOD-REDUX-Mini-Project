@@ -1,0 +1,21 @@
+
+body {
+  margin: 0;
+  min-height: 100vh;
+
+  background: radial-gradient(
+    ellipse at center,
+    #FF5C5C 0%,
+    #FF4D55 40%,
+    #D92B3B 75%,
+    #8B0D1E 100%
+  );
+
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.App {
+  font-family: sans-serif;
+  text-align: center;
+}
